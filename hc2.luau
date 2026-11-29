@@ -7,7 +7,6 @@ getgenv().AutoMercenary = true
 getgenv().MercenaryPath = 271
 -- [ End Settings ] --
 loadstring(game:HttpGet("https://getaether.cc/loader.lua"))()
-loadstring(game:HttpGet("https://flowauth.net/v1/loaders/10bc665eca6c18011fba4454f258bab7.lua"))()
 TDS:Loadout("Gatling Gun", "Minigunner", "Ranger", "Mercenary Base", "Pyromancer")
 TDS:Mode("Hardcore")
 TDS:GameInfo("Wretched Front", {Limitation = true, Committed = true, Quarantine = true})
