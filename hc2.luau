@@ -161,7 +161,7 @@ TDS:Upgrade(8)
 TDS:Upgrade(8)
 TDS:Upgrade(10)
 TDS:Upgrade(10)
-
+TDS:SetOption(3, "Track", "Red")
 -- [ Wave 41 ] --
 TDS:Upgrade(6)
 TDS:Upgrade(6)
@@ -223,3 +223,6 @@ TDS:SetTarget(6, "Random")
 TDS:SetTarget(6, "Farthest")
 TDS:SetTarget(5, "Last")
 TDS:SetTarget(4, "Last")
+
+-- [ Wave 44 ] --
+TDS:TimeScale(1)
